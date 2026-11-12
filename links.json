@@ -76,6 +76,16 @@
     "tags": ["mcp", "hcl", "lotus", "notes"]
   },
   {
+    "id": "bead-studio",
+    "title": "Bead Studio",
+    "desc": "AI 協作的拼豆設計工具",
+    "url": "https://github.com/InfernoPC/bead-studio",
+    "category": "projects",
+    "icon": "⁙",
+    "color": "pink",
+    "tags": ["拼豆", "perler", "mcp", "ai", "pixel art", "typescript"]
+  },
+  {
     "id": "myage",
     "title": "My True Age",
     "desc": "算出你的真實年齡",
