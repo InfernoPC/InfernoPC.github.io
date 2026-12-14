@@ -86,6 +86,16 @@
     "tags": ["拼豆", "perler", "mcp", "ai", "pixel art", "typescript"]
   },
   {
+    "id": "chrome-speed-dial",
+    "title": "Speed Dial",
+    "desc": "以巢狀群組管理網址的 Chrome 新分頁",
+    "url": "https://github.com/InfernoPC/chrome-speed-dial",
+    "category": "projects",
+    "icon": "❖",
+    "color": "sky",
+    "tags": ["chrome", "extension", "new tab", "speed dial", "新分頁", "書籤", "preact", "typescript"]
+  },
+  {
     "id": "myage",
     "title": "My True Age",
     "desc": "算出你的真實年齡",
